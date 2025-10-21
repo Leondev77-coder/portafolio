@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "ecotracker",
+      "description": "EcoTracker dashboard with green charts and statistics",
+      "imageUrl": "https://images.unsplash.com/photo-1759661966728-4a02e3c6ed91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkYXNoYm9hcmQlMjBjaGFydHxlbnwwfHx8fDE3NjA5OTgxNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dashboard chart"
+    },
+    {
+      "id": "taskmaster",
+      "description": "TaskMaster Pro Kanban board interface",
+      "imageUrl": "https://images.unsplash.com/photo-1631203924388-644782a70944?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxrYW5iYW4lMjBib2FyZHxlbnwwfHx8fDE3NjEwMjkwNTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kanban board"
+    },
+    {
+      "id": "smartshop",
+      "description": "SmartShop modern e-commerce storefront with product recommendations",
+      "imageUrl": "https://images.unsplash.com/photo-1691096674326-74cfe19c04cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlY29tbWVyY2UlMjBwcm9kdWN0c3xlbnwwfHx8fDE3NjEwNTYyMjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ecommerce products"
+    },
+    {
+      "id": "devconnect",
+      "description": "DevConnect social feed with code snippets",
+      "imageUrl": "https://images.unsplash.com/photo-1561347981-969c80cf4463?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb2RlJTIwc29jaWFsfGVufDB8fHx8MTc2MTA5MDMxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code social"
+    },
+    {
+      "id": "healthsync",
+      "description": "HealthSync professional medical dashboard with a calendar",
+      "imageUrl": "https://images.unsplash.com/photo-1636257021575-660116eedbba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtZWRpY2FsJTIwZGFzaGJvYXJkfGVufDB8fHx8MTc2MTA5MDMxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medical dashboard"
+    }
+  ]
 }
