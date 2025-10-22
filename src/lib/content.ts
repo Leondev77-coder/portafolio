@@ -5,7 +5,7 @@ export const content = {
       contact: 'Contact',
     },
     hero: {
-      title: "Juan Pérez - Full Stack Developer",
+      title: "Leonardo Godoy - Full Stack Developer",
       subtitle: "Transforming ideas into innovative digital solutions",
       description: "I am a developer passionate about creating robust and scalable web applications. With over 3 years of experience in full stack development, I specialize in JavaScript, React, Node.js, and Python. My approach combines clean code, best practices, and user-centered design to deliver products that truly make a difference.",
       skills: ['React', 'Node.js', 'Python', 'MongoDB', 'PostgreSQL', 'Git'],
@@ -33,7 +33,7 @@ export const content = {
       },
     },
     footer: {
-      copyright: '© 2024 Juan Pérez. All rights reserved.',
+      copyright: '© 2024 Leonardo Godoy. All rights reserved.',
     },
     aiShowcase: {
       title: 'AI Recommendation System',
@@ -51,7 +51,7 @@ export const content = {
       contact: 'Contacto',
     },
     hero: {
-      title: "Juan Pérez - Desarrollador Full Stack",
+      title: "Leonardo Godoy - Desarrollador Full Stack",
       subtitle: "Transformando ideas en soluciones digitales innovadoras",
       description: "Soy un desarrollador apasionado por crear aplicaciones web robustas y escalables. Con más de 3 años de experiencia en el desarrollo full stack, me especializo en JavaScript, React, Node.js y Python. Mi enfoque combina código limpio, buenas prácticas y diseño centrado en el usuario para entregar productos que realmente marquen la diferencia.",
       skills: ['React', 'Node.js', 'Python', 'MongoDB', 'PostgreSQL', 'Git'],
@@ -79,7 +79,7 @@ export const content = {
       },
     },
     footer: {
-      copyright: '© 2024 Juan Pérez. Todos los derechos reservados.',
+      copyright: '© 2024 Leonardo Godoy. Todos los derechos reservados.',
     },
     aiShowcase: {
       title: 'Sistema de Recomendación con IA',

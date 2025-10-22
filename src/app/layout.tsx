@@ -9,9 +9,9 @@ import { Toaster } from '@/components/ui/toaster';
 import { BackToTop } from '@/components/layout/back-to-top';
 
 export const metadata: Metadata = {
-  title: 'DevFolio Pro | Juan Pérez',
-  description: 'Juan Pérez - Full Stack Developer Portfolio. Transforming ideas into innovative digital solutions.',
-  keywords: ['Full Stack Developer', 'React', 'Node.js', 'Python', 'Portfolio', 'Juan Pérez'],
+  title: 'DevFolio Pro | Leonardo Godoy',
+  description: 'Leonardo Godoy - Full Stack Developer Portfolio. Transforming ideas into innovative digital solutions.',
+  keywords: ['Full Stack Developer', 'React', 'Node.js', 'Python', 'Portfolio', 'Leonardo Godoy'],
 };
 
 export default function RootLayout({

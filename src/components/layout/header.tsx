@@ -38,7 +38,7 @@ export function Header() {
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="text-xl font-bold font-headline hover:text-primary transition-colors">
-          Juan Pérez
+          Leonardo Godoy
         </Link>
         <nav className="hidden items-center gap-4 md:flex">
           {navLinks.map((link) => (
