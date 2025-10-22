@@ -26,7 +26,7 @@ function ProjectCard({ project, index, t }: { project: ProjectType; index: numbe
           <a href={project.link} target="_blank" rel="noopener noreferrer">
             <Image
               src={image?.imageUrl || ''}
-              alt={project.title[language]}
+              alt={project.title[language] || "Project image"}
               width={1200}
               height={800}
               className="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105"
